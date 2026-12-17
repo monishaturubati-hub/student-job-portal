@@ -30,7 +30,6 @@ nav a {
     min-height: 60vh;
     position: relative;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 60px 20px;
