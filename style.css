@@ -25,7 +25,6 @@ nav a {
     cursor: pointer;
 }
 
-
 .hero {
     min-height: 60vh;
     position: relative;
@@ -54,7 +53,6 @@ nav a {
     background: rgba(0,0,0,0.4);
     padding: 20px;
 }
-
 .btn {
     padding: 10px 20px;
     background: orange;
