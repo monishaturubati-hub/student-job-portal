@@ -143,8 +143,14 @@ form {
 }
 
 .company-card img {
+    display: block;
     height: 60px;
-    margin-bottom: 20px;
+    width: 150px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0 auto 20px;
+    visibility: visible;
+    opacity: 1;
 }
 
 .company-card p {
