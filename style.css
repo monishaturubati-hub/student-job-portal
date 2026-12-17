@@ -250,3 +250,26 @@ form {
         font-size: 14px;
     }
 }
+.hero .hero-content {
+    padding: 40px 30px !important;
+    max-width: 95% !important;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.hero .hero-content h2 {
+    font-size: 28px !important;
+    margin-bottom: 25px !important;
+    line-height: 1.5 !important;
+}
+
+.hero .hero-content p {
+    font-size: 16px !important;
+    margin-bottom: 25px !important;
+    line-height: 1.8 !important;
+}
+
+.hero .hero-content .btn {
+    padding: 14px 28px !important;
+    font-size: 16px !important;
+    margin-top: 10px !important;
+}
