@@ -213,3 +213,40 @@ form {
     text-decoration: none;
     color: inherit;
 }
+.hero-content {
+    position: relative;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px 25px;
+    border-radius: 10px;
+    max-width: 90%;
+}
+
+.hero-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.hero-content .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+}
